@@ -6,13 +6,13 @@ asyncpg
 grpc-interceptor[testing]
 httpx
 httpx-ws
-litellm>=1.0.3,<1.57.5
+litellm>=1.0.3,<1.74.1
 nest-asyncio # for executor testing
 numpy
 openai>=1.0.0
 pandas-stubs==2.0.3.230814
 pandas>=1.0
-protobuf==3.20.2  # version minimum (for tests)
+protobuf==4.25.8  # version minimum (for tests)
 psycopg[binary,pool]
 pyarrow-stubs
 pytest-postgresql
@@ -25,4 +25,4 @@ types-pytz
 typing-extensions
 vcrpy
 aiohttp>=3.0; python_version < "3.10"
-urllib3<2.0; python_version < "3.10"
+urllib3<3.0; python_version < "3.10"
