@@ -27,14 +27,14 @@ googleapis-common-protos==1.63.0
     #   opentelemetry-exporter-otlp-proto-http
 grpcio==1.62.1
     # via opentelemetry-exporter-otlp-proto-grpc
-h11==0.14.0
+h11==0.16.0
     # via
     #   httpcore
     #   uvicorn
 httpcore==1.0.5
     # via httpx
 httpx==0.27.0
-idna==3.6
+idna==3.13
     # via
     #   anyio
     #   httpx
@@ -67,7 +67,7 @@ opentelemetry-sdk==1.24.0
     #   opentelemetry-exporter-otlp-proto-http
 opentelemetry-semantic-conventions==0.45b0
     # via opentelemetry-sdk
-protobuf==4.25.3
+protobuf==5.29.6
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
@@ -81,7 +81,7 @@ sniffio==1.3.1
     # via
     #   anyio
     #   httpx
-starlette==0.40.0
+starlette==0.49.1
     # via fastapi
 typing-extensions==4.11.0
     # via
@@ -89,7 +89,7 @@ typing-extensions==4.11.0
     #   opentelemetry-sdk
     #   pydantic
     #   pydantic-core
-urllib3==2.2.1
+urllib3==2.6.3
     # via requests
 uvicorn==0.29.0
 wrapt==1.16.0
